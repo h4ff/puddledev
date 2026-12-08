@@ -1,6 +1,6 @@
-# Duck Pond — v1.3-dev.1
+# Duck Pond — v1.3-dev.2
 
-## v1.3-dev.1 — Tie-aware scoreboard (8 Dec 2026)
+## v1.3-dev.2 — Tie-aware scoreboard (8 Dec 2026)
 
 - Keep the three physical scoreboard rows and existing scene artwork. When more than three players share first place, show the joint-leader count and rotate the visible names every four seconds, advancing one place per tick. Every tied leader receives equal display time.
 - With three or fewer first-place players, retain the original physical scoreboard behaviour. The existing ranking rules and leader caps are unchanged.
