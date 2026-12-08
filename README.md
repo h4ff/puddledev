@@ -1,4 +1,16 @@
-# Duck Pond — v1.2-dev.38
+# Duck Pond — v1.3-dev.1
+
+## v1.3-dev.1 — Tie-aware scoreboard (8 Dec 2026)
+
+- Keep the three physical scoreboard rows and existing scene artwork. When more than three players share first place, show the joint-leader count and rotate the visible names every four seconds, advancing one place per tick. Every tied leader receives equal display time.
+- With three or fewer first-place players, retain the original physical scoreboard behaviour. The existing ranking rules and leader caps are unchanged.
+- Open the scoreboard to see all players with recorded ducks through the selected club week, with real competition ranks, total ducks and standard/golden/diamond breakdowns. The list scrolls independently of its heading and close button and is no longer clipped by the pond viewport.
+- Rotation pauses during duck entry and the cricket minigame; it resumes in leaderboard mode. No gameplay, audio, artwork or admin changes.
+- Both source URLs are cache-busted to this version.
+
+**Development deployment:** upload `src/`, `index.html` and `README.md` to `puddledev`. Preserve the existing GitHub `data/` and `assets/` directories. The full archive retains the prior sample CSVs for local use; an optional separate local-only tie fixture is provided for testing four joint leaders. Do not overwrite the admin-managed CSVs on GitHub. ChatGPT produces and tests files; deployments are performed manually by the user (no Codex or direct GitHub commits).
+
+
 
 ## v1.0.3 – Smart TV stability
 
