@@ -680,12 +680,24 @@
             name.textContent = displayPlayerName(leader.player);
             const breakdown = document.createElement("span");
             breakdown.className = "leaderboard-breakdown";
-            [["standard", leader.standardCount], ["golden", leader.goldenCount], ["diamond", leader.diamondCount]].forEach(([type, count]) => {
+            [["diamond", leader.diamondCount], ["golden", leader.goldenCount], ["standard", leader.standardCount]].forEach(([type, count]) => {
                 if (!count)
                     return;
                 const item = document.createElement("span");
                 item.className = `leaderboard-type ${type}`;
-                item.textContent = `${count} ${type}`;
+                item.setAttribute("aria-label", `${count} ${type} duck${count === 1 ? "" : "s"}`);
+                item.title = `${count} ${type} duck${count === 1 ? "" : "s"}`;
+                const icon = document.createElement("span");
+                icon.className = "leaderboard-type-icon";
+                icon.setAttribute("aria-hidden", "true");
+                const image = document.createElement("img");
+                image.src = swimBodySrc(type, "white");
+                image.alt = "";
+                icon.appendChild(image);
+                const amount = document.createElement("span");
+                amount.className = "leaderboard-type-count";
+                amount.textContent = String(count);
+                item.append(icon, amount);
                 breakdown.appendChild(item);
             });
             player.append(name, breakdown);
