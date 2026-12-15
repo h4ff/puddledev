@@ -1,4 +1,11 @@
-# Duck Pond — v1.3-dev.3
+# Duck Pond — v1.3-dev.4
+
+## v1.3-dev.4 — Player eyewear (15 Dec 2026)
+
+- Optional `eyewear` player characteristic: `none` or `glasses`. Legacy 12-column player CSVs remain readable and default to none. New admin supports migration on first player publication.
+- Three original 512×512 glasses overlays: walking, swimming left, swimming right. Swimming uses a counter-mirror to keep the supplied direction-specific art aligned. Glasses sit above face/blinks and below headwear. Gangnam aviators remain event-only.
+- Deploy to development first: upload `src/`, `index.html`, `README.md`, `docs/DECISIONS.md`, and the new `assets/duck/eyewear/` directory. Preserve all live CSVs and other artwork. Deploy admin dev.11 after Pages serves the new assets.
+- Player appearance changes apply to all that player’s ducks, including historical week playback. Full archive includes local sample CSVs only; do not upload them.
 
 ## v1.3-dev.3 — Thursday–Wednesday club weeks (10 Dec 2026)
 
